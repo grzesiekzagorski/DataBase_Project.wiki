@@ -6,7 +6,7 @@ Aplikacja, którą wykonałem jest prostym programem pełniącym rolę interfejs
 * wyświetlenie wszystkich rekordów w bazie,
 * edycja rekordu.
 
-Projekt oparty jest na języku Java. Do połączenia interfejsu z bazą danych wykorzystałem bibliotekę JDBC. Interfejsu został wykonany przy pomocy biblioteki Swing, a jego wygląd prezentuję na poniższej grafice:
+Projekt oparty jest na języku Java. Do połączenia interfejsu z bazą danych wykorzystałem bibliotekę JDBC. Interfejs został wykonany przy pomocy biblioteki Swing, a jego wygląd prezentuję na poniższej grafice:
 
 ![Interfejs użytkownika](https://github.com/grzesiekzagorski/DataBase_Project/blob/master/zdjęcia/interfejs.jpg)
 
