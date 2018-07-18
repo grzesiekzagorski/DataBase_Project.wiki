@@ -3,6 +3,7 @@ Aplikacja, którą wykonałem jest prostym programem pełniącym rolę interfejs
 * dodanie rekordu,
 * usunięcie rekordu,
 * wyszukanie rekordu po imieniu lub/oraz po nazwisku,
+* wyświetlenie wszystkich rekordów w bazie,
 * edycja rekordu.
 
 Projekt oparty jest na języku Java.Do połączenia interfejsu z bazą danych wykorzystałem bibliotekę JDBC. Interfejsu został wykonany przy pomocy biblioteki Swing, a jego wygląd prezentuję na poniższej grafice:
