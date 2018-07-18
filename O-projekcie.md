@@ -1,9 +1,9 @@
 # 1. Opis aplikacji
 Aplikacja, którą wykonałem jest prostym programem pełniącym rolę interfejsu użytkownika do zarządzania bazą danych. Program posiada następujące funkcje:
-        ###  * dodanie rekordu,
-        ### * usunięcie rekordu,
-        ###  * wyszukanie rekordu po imieniu lub/oraz po nazwisku,
-        ###  * edycja rekordu.
+* dodanie rekordu,
+* usunięcie rekordu,
+* wyszukanie rekordu po imieniu lub/oraz po nazwisku,
+* edycja rekordu.
 Projekt oparty jest na języku Java.Do połączenia interfejsu z bazą danych wykorzystałem bibliotekę JDBC. Interfejsu został wykonany przy pomocy biblioteki Swing, a jego wygląd prezentuję na poniższej grafice:
 
 ![Interfejs użytkownika](https://github.com/grzesiekzagorski/DataBase_Project/blob/master/zdjęcia/interfejs.jpg)
