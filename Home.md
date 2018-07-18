@@ -1,0 +1,1 @@
+Wiki z DataBase_Project, czyli aplikacji umożliwiającej zarządzanie bazą danych
