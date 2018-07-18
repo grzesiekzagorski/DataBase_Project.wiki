@@ -24,5 +24,6 @@ JDBC, czyli Java DataBase Conectivity - jest to interfejs pozwalający na ustano
 ## Swing
 Swing to technologia - zestaw bibliotek dla języka Java - służąca do implementacji aplikacji Graficznego Interfejsu Użytkownika (ang. Graphical User Interface, akr. GUI); zarówno typowych aplikacji uruchamianych bezpośrednio przez system operacyjny, jak i apletów osadzanych na stronach WWW.
 
-
+## Intellij IDEA
+Zintegrowane środowisko programowania Java (IDE) do tworzenia oprogramowania komputerowego.
  
