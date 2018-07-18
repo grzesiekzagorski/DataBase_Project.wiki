@@ -17,11 +17,11 @@ Baza składa się z 5 tabel, jej wygląd prezentuję na niżej zamieszczonym dia
 
 # 3.Opis użytych technologii i bibliotek
 
-## * JDBC
+## JDBC
 
 JDBC, czyli Java DataBase Conectivity - jest to interfejs pozwalający na ustanowienie połączenia do bazy danych z poziomu aplikacji napisanej w Javie. Biblioteki, których potrzebujemy, zawierają pakiety java.sql.* i są w taki sam sposób dostępny jak  kolekcje w pakietach java.util.* .
 
-## * Swing
+## Swing
 Swing to technologia - zestaw bibliotek dla języka Java - służąca do implementacji aplikacji Graficznego Interfejsu Użytkownika (ang. Graphical User Interface, akr. GUI); zarówno typowych aplikacji uruchamianych bezpośrednio przez system operacyjny, jak i apletów osadzanych na stronach WWW.
 
 
