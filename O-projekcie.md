@@ -11,7 +11,7 @@ Projekt oparty jest na języku Java.Do połączenia interfejsu z bazą danych wy
 
 # 2. Baza danych
 Baza danych została wykonana w języku SQL w oparciu o PostgreSQL - system zarządzania relacyjnymi bazami danych.
-Baza składa się z 5 tabel, jej wygląd prezentuję na niżej zamieszczonym diagramie:
+Baza składa się z 6 tabel, jej wygląd prezentuję na niżej zamieszczonym diagramie:
 
 ![Diagram Bazy](https://github.com/grzesiekzagorski/DataBase_Project/blob/master/zdjęcia/bazaDiagram.jpg) 
 
